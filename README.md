@@ -16,6 +16,9 @@
  \* *Check My Pinned Projects Below!* \*
 ###
 
+<a href="https://www.chipmaster.io"><img width="2560" height="400" alt="chipmaster github banner" src="https://github.com/user-attachments/assets/1d033d1d-b4fe-49a5-9600-f05bc5092d11" /></a>
+
+
 # 💻 My Tech Stack:
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="41" alt="vscode logo"  />
