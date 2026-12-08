@@ -13,7 +13,6 @@
   <a href="https://www.linkedin.com/in/amzu12/"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" style="padding-bottom:4px;"></a>
 </p>
 
- \* *Check My Pinned Projects Below!* \*
 ###
 
 <a href="https://www.chipmaster.io"><img width="2560" height="400" alt="chipmaster github banner" src="https://github.com/user-attachments/assets/1d033d1d-b4fe-49a5-9600-f05bc5092d11" /></a>
