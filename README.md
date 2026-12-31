@@ -16,6 +16,7 @@
 ###
 
 <a href="https://www.chipmaster.io"><img width="2560" height="400" alt="chipmaster github banner" src="https://github.com/user-attachments/assets/1d033d1d-b4fe-49a5-9600-f05bc5092d11" /></a>
+<a href="https://marketplace.visualstudio.com/items?itemName=AmirZehavi.openwave"><img width="2560" height="400" alt="banner" src="https://github.com/user-attachments/assets/09d891bf-9de5-4699-8f59-12e50d39aa79" /></a>
 
 
 # 💻 My Tech Stack:
